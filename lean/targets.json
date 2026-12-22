@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-020824-A780-PureBipartiteReducedEntropyEquality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0c16ba93e646496ee0652a5441385f3f3ac7b1eb4cc41adf95e8d78559ac6529",
+      "source": {
+        "revision": "599f70cebe3f7defce4067fac7961ff1b9352fac",
+        "path": "README.md",
+        "sha256": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71",
+        "authors": [
+          "Charles H. Bennett",
+          "David P. DiVincenzo",
+          "John A. Smolin",
+          "William K. Wootters"
+        ],
+        "locator": "Page 1, Section I, paragraph beginning Bipartite entanglement",
+        "prior_credit": "Bennett, DiVincenzo, Smolin and Wootters define the entanglement of formation for a pure state in Section 1.2 Equation 2, using either reduced density matrix. Yang, Xu, Fei and Luo recall that definition. Codex (GPT-6) independently proves the equality for actual partial traces using the rectangular characteristic polynomial identity and the Hermitian eigenvalue formula; the checked solution PureFormationActualSolution.lean has SHA-256 40f23875ab042f268b408f6b41b5f3df26f2bd8aea20c58ebf0b41a820537098."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every normalized pure bipartite state in arbitrary positive finite local dimensions, the entanglement of formation defined by the reduced von Neumann entropy equals the entropy of either actual reduced density matrix, in bits.",
+          "title": "Equality of the two reduced entropies of a finite bipartite pure state",
+          "value": "The original text identifies the pure-state formation quantity with reduced entropy. The new exact model constructs a normalized pure density matrix and its two partial traces. The proof establishes their common entropy by showing that their characteristic roots differ only by appended zero roots, which contribute zero."
+        },
+        "zh": {
+          "statement": "对任意正有限局域维数的归一双体纯态，由约化 von Neumann 熵定义的纠缠形成熵等于任一实际约化密度矩阵的熵，以比特为单位。",
+          "title": "有限双体纯态的两侧约化熵相等",
+          "value": "通过真实纯态外积及两侧偏迹，核验任一约化态熵等于纯态纠缠形成熵。"
+        }
+      }
+    }
+  }
 }
