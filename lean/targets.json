@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0c16ba93e646496ee0652a5441385f3f3ac7b1eb4cc41adf95e8d78559ac6529",
-      "source": {
-        "revision": "599f70cebe3f7defce4067fac7961ff1b9352fac",
-        "path": "README.md",
-        "sha256": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71",
-        "authors": [
-          "Charles H. Bennett",
-          "David P. DiVincenzo",
-          "John A. Smolin",
-          "William K. Wootters"
-        ],
-        "locator": "Page 1, Section I, paragraph beginning Bipartite entanglement",
-        "prior_credit": "Bennett, DiVincenzo, Smolin and Wootters define the entanglement of formation for a pure state in Section 1.2 Equation 2, using either reduced density matrix. Yang, Xu, Fei and Luo recall that definition. Codex (GPT-6) independently proves the equality for actual partial traces using the rectangular characteristic polynomial identity and the Hermitian eigenvalue formula; the checked solution PureFormationActualSolution.lean has SHA-256 40f23875ab042f268b408f6b41b5f3df26f2bd8aea20c58ebf0b41a820537098."
-      },
       "reading": {
         "en": {
           "statement": "For every normalized pure bipartite state in arbitrary positive finite local dimensions, the entanglement of formation defined by the reduced von Neumann entropy equals the entropy of either actual reduced density matrix, in bits.",
@@ -38,7 +23,46 @@
           "title": "有限双体纯态的两侧约化熵相等",
           "value": "通过真实纯态外积及两侧偏迹，核验任一约化态熵等于纯态纠缠形成熵。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All positive finite local dimensions are included, including unequal dimensions and rank-deficient reduced states. Zero eigenvalues contribute zero.",
+        "correspondence": {
+          "conclusion": "For every normalized pure bipartite state in arbitrary positive finite local dimensions, the entanglement of formation defined by the reduced von Neumann entropy equals the entropy of either actual reduced density matrix, in bits.",
+          "correspondence": "For a normalized coefficient matrix C, the first partial trace is its product with its conjugate transpose. The second is the transpose of the reversed product. The rectangular characteristic polynomial identity equalizes the spectra after padding by zero roots. The Hermitian spectral theorem identifies each root enumeration with the actual real eigenvalues. Summing the entropy function annihilates padded zero roots. Thus both actual reduced-density entropies equal the pure formation quantity defined from the first reduced density.",
+          "definitions": "The complex coefficient matrix has squared Hilbert–Schmidt norm one. Construct the pure density matrix as the outer product of its coefficient vector. The two reduced matrices are its entrywise partial traces. Entropy is the negative sum of eigenvalue times its natural logarithm, divided by the logarithm of two. Zero eigenvalues contribute zero.",
+          "hypotheses": "The complex coefficient matrix has squared Hilbert–Schmidt norm one. Construct the pure density matrix as the outer product of its coefficient vector. The two reduced matrices are its entrywise partial traces. Entropy is the negative sum of eigenvalue times its natural logarithm, divided by the logarithm of two. Zero eigenvalues contribute zero.",
+          "reviewer": "site-review-Gk_sZa_T2hanGj7ovDeEhVtxo8JlZ74tFuEL3NzuWPc",
+          "scope": "Page 1, Section I, paragraph beginning Bipartite entanglement",
+          "source_statement": "For every normalized pure bipartite state in arbitrary positive finite local dimensions, the entanglement of formation defined by the reduced von Neumann entropy equals the entropy of either actual reduced density matrix, in bits."
+        },
+        "dependencies": "Mathlib finite complex matrices, partial trace expressed as a finite sum, Hermitian spectral theorem, rectangular characteristic polynomial identity, multiset roots, and real logarithms.",
+        "domains": "The complex coefficient matrix has squared Hilbert–Schmidt norm one. Construct the pure density matrix as the outer product of its coefficient vector. The two reduced matrices are its entrywise partial traces. Entropy is the negative sum of eigenvalue times its natural logarithm, divided by the logarithm of two. Zero eigenvalues contribute zero.",
+        "evidence": {
+          "audit_sha256": "5dddaddc019cc3d5712a936ca7ade848b762e23e08e681e5cb7d0bfe0639900f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8c655dbb38ef982130d4438527e8d3061a373543a4c57e35d5a70577b82914bb"
+        },
+        "nonvacuity": "A coefficient matrix with one entry equal to one and all other entries zero satisfies normalization. Entangled normalized coefficient matrices are also included.",
+        "preparer": "site-publication-599f70cebe3f7defce4067fac7961ff1b9352fac",
+        "reviewer": "site-review-Gk_sZa_T2hanGj7ovDeEhVtxo8JlZ74tFuEL3NzuWPc",
+        "source_sha256": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71",
+        "target_digest": "0c16ba93e646496ee0652a5441385f3f3ac7b1eb4cc41adf95e8d78559ac6529"
+      },
+      "source": {
+        "authors": [
+          "Charles H. Bennett",
+          "David P. DiVincenzo",
+          "John A. Smolin",
+          "William K. Wootters"
+        ],
+        "locator": "Page 1, Section I, paragraph beginning Bipartite entanglement",
+        "path": "README.md",
+        "prior_credit": "Bennett, DiVincenzo, Smolin and Wootters define the entanglement of formation for a pure state in Section 1.2 Equation 2, using either reduced density matrix. Yang, Xu, Fei and Luo recall that definition. Codex (GPT-6) independently proves the equality for actual partial traces using the rectangular characteristic polynomial identity and the Hermitian eigenvalue formula; the checked solution PureFormationActualSolution.lean has SHA-256 40f23875ab042f268b408f6b41b5f3df26f2bd8aea20c58ebf0b41a820537098.",
+        "revision": "599f70cebe3f7defce4067fac7961ff1b9352fac",
+        "sha256": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71"
+      },
+      "state": "ready",
+      "target_digest": "0c16ba93e646496ee0652a5441385f3f3ac7b1eb4cc41adf95e8d78559ac6529"
     }
   }
 }

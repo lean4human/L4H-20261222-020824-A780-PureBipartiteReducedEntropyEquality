@@ -1,0 +1,78 @@
+{
+  "clauses": [
+    {
+      "excerpt": "One example is the entanglement of formation [5], defined as the von Neumann entropy of the reduced density matrix, which characterizes the total uncertainty associated with entanglement.",
+      "id": "pureFormationEntropySpectrumPadding",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (m n : ℕ) (C : Matrix (Fin m) (Fin n) ℂ),\n    0 < m → 0 < n → (∑ i, ∑ j, Complex.normSq (C i j)) = 1 →\n    ∃ (hL : (reducedLeft C).IsHermitian) (hR : (reducedRight C).IsHermitian),\n      pureFormationEntropy C = spectralEntropy hL ∧\n      pureFormationEntropy C = spectralEntropy hR",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-599f70cebe3f7defce4067fac7961ff1b9352fac",
+  "reading": {
+    "en": {
+      "contribution": "Independent finite-dimensional Lean proof of the entropy equality for the actual two reduced density matrices.",
+      "credit": "Bennett, DiVincenzo, Smolin and Wootters define the entanglement of formation for a pure state in Section 1.2 Equation 2, using either reduced density matrix. Yang, Xu, Fei and Luo recall that definition. Codex (GPT-6) independently proves the equality for actual partial traces using the rectangular characteristic polynomial identity and the Hermitian eigenvalue formula; the checked solution PureFormationActualSolution.lean has SHA-256 40f23875ab042f268b408f6b41b5f3df26f2bd8aea20c58ebf0b41a820537098.",
+      "motivation": "The original text identifies the pure-state formation quantity with reduced entropy. The new exact model constructs a normalized pure density matrix and its two partial traces. The proof establishes their common entropy by showing that their characteristic roots differ only by appended zero roots, which contribute zero.",
+      "statement": "For every normalized pure bipartite state in arbitrary positive finite local dimensions, the entanglement of formation defined by the reduced von Neumann entropy equals the entropy of either actual reduced density matrix, in bits.",
+      "title": "Equality of the two reduced entropies of a finite bipartite pure state"
+    },
+    "zh": {
+      "contribution": "公开精确的有限维 Lean 命题和独立证明。",
+      "credit": "保留既有来源和作者归属。",
+      "motivation": "核验原文数学陈述。",
+      "statement": "对任意正有限局域维数的归一双体纯态，由约化 von Neumann 熵定义的纠缠形成熵等于任一实际约化密度矩阵的熵，以比特为单位。",
+      "title": "有限双体纯态的两侧约化熵相等"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-020824-A780-PureBipartiteReducedEntropyEquality",
+  "review_scope": {
+    "boundary_cases": "All positive finite local dimensions are included, including unequal dimensions and rank-deficient reduced states. Zero eigenvalues contribute zero.",
+    "correspondence": {
+      "conclusion": "For every normalized pure bipartite state in arbitrary positive finite local dimensions, the entanglement of formation defined by the reduced von Neumann entropy equals the entropy of either actual reduced density matrix, in bits.",
+      "correspondence": "For a normalized coefficient matrix C, the first partial trace is its product with its conjugate transpose. The second is the transpose of the reversed product. The rectangular characteristic polynomial identity equalizes the spectra after padding by zero roots. The Hermitian spectral theorem identifies each root enumeration with the actual real eigenvalues. Summing the entropy function annihilates padded zero roots. Thus both actual reduced-density entropies equal the pure formation quantity defined from the first reduced density.",
+      "definitions": "The complex coefficient matrix has squared Hilbert–Schmidt norm one. Construct the pure density matrix as the outer product of its coefficient vector. The two reduced matrices are its entrywise partial traces. Entropy is the negative sum of eigenvalue times its natural logarithm, divided by the logarithm of two. Zero eigenvalues contribute zero.",
+      "hypotheses": "The complex coefficient matrix has squared Hilbert–Schmidt norm one. Construct the pure density matrix as the outer product of its coefficient vector. The two reduced matrices are its entrywise partial traces. Entropy is the negative sum of eigenvalue times its natural logarithm, divided by the logarithm of two. Zero eigenvalues contribute zero.",
+      "reviewer": "site-review-Gk_sZa_T2hanGj7ovDeEhVtxo8JlZ74tFuEL3NzuWPc",
+      "scope": "Page 1, Section I, paragraph beginning Bipartite entanglement",
+      "source_statement": "For every normalized pure bipartite state in arbitrary positive finite local dimensions, the entanglement of formation defined by the reduced von Neumann entropy equals the entropy of either actual reduced density matrix, in bits."
+    },
+    "dependencies": "Mathlib finite complex matrices, partial trace expressed as a finite sum, Hermitian spectral theorem, rectangular characteristic polynomial identity, multiset roots, and real logarithms.",
+    "domains": "The complex coefficient matrix has squared Hilbert–Schmidt norm one. Construct the pure density matrix as the outer product of its coefficient vector. The two reduced matrices are its entrywise partial traces. Entropy is the negative sum of eigenvalue times its natural logarithm, divided by the logarithm of two. Zero eigenvalues contribute zero.",
+    "nonvacuity": "A coefficient matrix with one entry equal to one and all other entries zero satisfies normalization. Entangled normalized coefficient matrices are also included.",
+    "preparer": "site-publication-599f70cebe3f7defce4067fac7961ff1b9352fac",
+    "reviewer": "site-review-Gk_sZa_T2hanGj7ovDeEhVtxo8JlZ74tFuEL3NzuWPc",
+    "source_sha256": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71",
+    "target_digest": "0c16ba93e646496ee0652a5441385f3f3ac7b1eb4cc41adf95e8d78559ac6529"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Charles H. Bennett",
+      "David P. DiVincenzo",
+      "John A. Smolin",
+      "William K. Wootters"
+    ],
+    "locator": "Page 1, Section I, paragraph beginning Bipartite entanglement",
+    "path": "README.md",
+    "prior_credit": "Bennett, DiVincenzo, Smolin and Wootters define the entanglement of formation for a pure state in Section 1.2 Equation 2, using either reduced density matrix. Yang, Xu, Fei and Luo recall that definition. Codex (GPT-6) independently proves the equality for actual partial traces using the rectangular characteristic polynomial identity and the Hermitian eigenvalue formula; the checked solution PureFormationActualSolution.lean has SHA-256 40f23875ab042f268b408f6b41b5f3df26f2bd8aea20c58ebf0b41a820537098.",
+    "revision": "599f70cebe3f7defce4067fac7961ff1b9352fac",
+    "sha256": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71"
+  },
+  "source_digest": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71",
+  "sources": {
+    "README.md": {
+      "sha256": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Matrix.Spectrum\nimport Mathlib.Analysis.SpecialFunctions.Log.Basic\nimport Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff\n\nopen scoped BigOperators\n\nnoncomputable def pureBipartiteDensity {m n : ℕ} (C : Matrix (Fin m) (Fin n) ℂ) :\n    Matrix (Fin m × Fin n) (Fin m × Fin n) ℂ :=\n  fun a b => C a.1 a.2 * star (C b.1 b.2)\n\nnoncomputable def reducedLeft {m n : ℕ} (C : Matrix (Fin m) (Fin n) ℂ) :\n    Matrix (Fin m) (Fin m) ℂ :=\n  fun a b => ∑ j : Fin n, pureBipartiteDensity C (a,j) (b,j)\n\nnoncomputable def reducedRight {m n : ℕ} (C : Matrix (Fin m) (Fin n) ℂ) :\n    Matrix (Fin n) (Fin n) ℂ :=\n  fun a b => ∑ i : Fin m, pureBipartiteDensity C (i,a) (i,b)\n\nnoncomputable def entropyTerm (z : ℂ) : ℝ := z.re * Real.log z.re\n\nnoncomputable def reducedEntropy {n : ℕ} (A : Matrix (Fin n) (Fin n) ℂ) : ℝ :=\n  -(A.charpoly.roots.map entropyTerm).sum / Real.log 2\n\nnoncomputable def spectralEntropy {n : ℕ} {A : Matrix (Fin n) (Fin n) ℂ}\n    (h : A.IsHermitian) : ℝ := -(∑ i, h.eigenvalues i * Real.log (h.eigenvalues i)) / Real.log 2\n\nnoncomputable def pureFormationEntropy {m n : ℕ} (C : Matrix (Fin m) (Fin n) ℂ) : ℝ :=\n  reducedEntropy (reducedLeft C)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (m n : ℕ) (C : Matrix (Fin m) (Fin n) ℂ),\n    0 < m → 0 < n → (∑ i, ∑ j, Complex.normSq (C i j)) = 1 →\n    ∃ (hL : (reducedLeft C).IsHermitian) (hR : (reducedRight C).IsHermitian),\n      pureFormationEntropy C = spectralEntropy hL ∧\n      pureFormationEntropy C = spectralEntropy hR\n",
+    "state": "preparing",
+    "target_digest": "0c16ba93e646496ee0652a5441385f3f3ac7b1eb4cc41adf95e8d78559ac6529"
+  },
+  "target_id": "proposition"
+}
