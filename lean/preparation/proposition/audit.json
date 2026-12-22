@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Extra zero roots and rank deficient states contribute zero with the stated logarithm convention.",
+      "clause": "pureFormationEntropySpectrumPadding",
+      "conclusion": "The entropy defined from the characteristic roots of the first marginal equals both spectral entropies in bits.",
+      "definitions": "The state entries are products of amplitudes and conjugates. Both partial traces sum the actual discarded index.",
+      "dependencies": "The first reduction is the left Gram matrix and the second is the transpose of the right Gram matrix. Transposition preserves the characteristic polynomial. The Gram matrices have the same nonzero squared singular values with multiplicity.",
+      "hypotheses": "The sum of squared amplitudes is one. Neither invertibility nor matching dimensions is required.",
+      "nonvacuity": "A single occupied matrix entry gives a pure product with entropy zero. A normalized diagonal pair gives one bit.",
+      "quantifiers": "Every normalized pure coefficient matrix in two arbitrary positive finite dimensions is tested.",
+      "scope_and_credit": "I checked the two actual marginal sums against pages four and five of https://arxiv.org/pdf/quant-ph/9604024v2 including Equation two. The introductory pure entropy attribution and the current target agree.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8c655dbb38ef982130d4438527e8d3061a373543a4c57e35d5a70577b82914bb",
+  "repository": "lean4human/L4H-20261222-020824-A780-PureBipartiteReducedEntropyEquality",
+  "reviewer_operation": "site-review-Gk_sZa_T2hanGj7ovDeEhVtxo8JlZ74tFuEL3NzuWPc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every normalized pure coefficient matrix in two arbitrary positive finite dimensions is tested. The state entries are products of amplitudes and conjugates. Both partial traces sum the actual discarded index. The sum of squared amplitudes is one. Neither invertibility nor matching dimensions is required. The entropy defined from the characteristic roots of the first marginal equals both spectral entropies in bits.",
+  "source_digest": "07bfd577e68bdd804b9b317968a92a1e5dc5163372ee162a56382cf41b235e71",
+  "target_id": "proposition"
+}
